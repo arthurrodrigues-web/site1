@@ -1,0 +1,21 @@
+body {
+    background-color: seagreen;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+h1{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: darkred;
+}
+
+.titulo-linguagem {
+    color: chocolate;
+}
+
+.sublinhado{
+    text-decoration: underline;
+}
+
+#exclusivo{
+    background-color: crimson;
+}
